@@ -6,8 +6,6 @@ This addition becomes valid with v1.0.0
 
 Creating robots is extremely easy, using the basic configuration template provided with default robots.
 
-
-
 #### Step 1 - Create a file in /AdvancedRobots/tasks/ folder
 To complete this task, you will need to think of a name for your new task. We're going to use 'DiamondMiner'.
 Create a 'DiamondMiner.yml' file in <your server folder>/plugins/AdvancedRobots/tasks/
@@ -15,28 +13,28 @@ Create a 'DiamondMiner.yml' file in <your server folder>/plugins/AdvancedRobots/
 #### Step 2 - Use the base template
 ```yaml
 # Name for this task
-taskName: 'Butcher'
-description: 'Fishes in water in-front of it'
-handItem: 'IRON_SWORD'
+taskName: '<name of your task>'
+description: '<task description>'
+handItem: '<material of item which robot will hold>'
 # RGB Colors for armor (https://rgbcolorcode.com/)
-armorColor: '255,0,0'
-robotName: '&f&l%playerName%&r''s &7&lButcher&r'
+armorColor: '<color of robot''s armor>' #e.g.: '255,0,0'
+robotName: '<robot''s name, will be displayed on top of robot''s head> '#%playerName% - owners name
 script:
   # Work types: [MINING, ATTACK, SELL, FISH]
-  workType: 'ATTACK'
+  workType: '<type>'
   workConfiguration:
     # List of objects to interact with, could be a mob or block materials
     # To add more than one object, use this formatting: 'zombie,skeleton,wither'
     # To allow interaction with all materials, leave this as empty ( '' )
     interactWith: ''
-    damage: 5
+    # damage: 0 #damage dealt to mob
     # replant: true - This setting can be used with farming robots
   # How frequent should this task be activated, in seconds
-  frequency: 3
+  frequency: 1
   # Interaction configuration
   interaction:
     # If 'ahead' is set to true, robot will only interact with object in-front of robot
-    ahead: false
+    ahead: true
     # If 'ahead' is set to 'false', then radius will be used
     radiusHandler:
       # Radius size, in blocks, to each side. 5 means 5x5x5 (x, y, z) (125) blocks will be affected
@@ -47,5 +45,6 @@ script:
     # Should hopper detection be activated and move drops to a hopper under robot?
     hopperDetection: true
     # Should drops be automtically sold (disables 2 settings above for drops)
-    autoSellDrops: false
-```
+    autoSellDrops: false```
+
+#### Step 3 - Configure your robot task
