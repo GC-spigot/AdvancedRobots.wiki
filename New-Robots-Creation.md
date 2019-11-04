@@ -45,6 +45,11 @@ script:
     # Should hopper detection be activated and move drops to a hopper under robot?
     hopperDetection: true
     # Should drops be automtically sold (disables 2 settings above for drops)
-    autoSellDrops: false ```
+    autoSellDrops: false
+```
 
 #### Step 3 - Configure your robot task
+Now that you configured your robot, you can just paste (if you haven't yet) the task's configuration into your created file . In my case, the configuration ended up looking like this: https://pastebin.com/raw/0f8sUV0R
+
+#### Step 4 - Restart the server
+Just restart the server. If everything was configured correctly, the task will appear in `/ar tasks` list of tasks.
