@@ -6,6 +6,8 @@ This addition becomes valid with v1.0.0
 
 Creating robots is extremely easy, using the basic configuration template provided with default robots.
 
+
+
 #### Step 1 - Create a file in /AdvancedRobots/tasks/ folder
 To complete this task, you will need to think of a name for your new task. We're going to use 'DiamondMiner'.
 Create a 'DiamondMiner.yml' file in <your server folder>/plugins/AdvancedRobots/tasks/
