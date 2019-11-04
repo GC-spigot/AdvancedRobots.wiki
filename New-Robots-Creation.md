@@ -45,6 +45,6 @@ script:
     # Should hopper detection be activated and move drops to a hopper under robot?
     hopperDetection: true
     # Should drops be automtically sold (disables 2 settings above for drops)
-    autoSellDrops: false```
+    autoSellDrops: false ```
 
 #### Step 3 - Configure your robot task
